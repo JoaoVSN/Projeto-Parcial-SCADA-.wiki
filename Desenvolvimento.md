@@ -5,6 +5,7 @@ Segue o histórico de avanços e dificuldades encontradas durante a implementaç
 # (28/01/2017)
 + Avanços: Instalamos o ScadaBR e o JDK necessário nos nossos notebooks. Também vimos a série de vídeos que usamos como tutorial para a integração com o Scada: [Tutorial ScadaBR ](https://www.youtube.com/playlist?list=PLbh4Rl3CpRRTS3WfAZF5dciFABuYxpQuj)
 
+
 # (04/02/2017)
 + Avanços: Escolha do circuito a ser implementado (definição do esquemático), primeira implementação na placa. 
 + Dificuldades: Falta do sensor de corrente fez que a implementação ainda não fosse completamente funcional.Além disso a impossibilidade de instalar o ScadaBR nos computadores do laboratório impediu que trabalhássemos no código.
@@ -14,6 +15,7 @@ Segue o histórico de avanços e dificuldades encontradas durante a implementaç
 # (08/02/2017)
 + Avanços: O sensor de corrente foi adicionado ao circuito, adicionamos o display "LCD Grove Backlight 2.0" e iniciamos o trabalho no código incluindo a biblioteca Modbus Slave (biblioteca usada para a comunicação de dados utilizado em sistemas de automação industrial).
 + Dificuldades: Não foi possível iniciar a integração com o ScadaBR já que estavamos sem nossos notebooks na ocasião.
+![](http://cfile22.uf.tistory.com/image/215BF03B54D87BF11BBC8F)
  
 # (11/02/2017)
 + Avanços: Primeira versão funcional do código integrador com a plataforma ScadaBR, primeiro contato com o sotware de monitoramento, certificou-se que o sensor de corrente funcionava da maneira correta.
