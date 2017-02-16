@@ -4,6 +4,8 @@
 
 * Criação de um código que integre o circuito montado no Arduino Mega para a ferramenta ScadaBR. O código deve ser estrutura de forma que a implementação de mais recursos a serem monitorados possa ser feita de maneira eficiente.
 
-* Análise das ferramentas do ScadaBR como software de monitoramento.
+* Análise das ferramentas do ScadaBR como software de monitoramento do esquemático abaixo: 
+[](http://blog.filipeflop.com/wp-content/uploads/2015/02/Circuito-Arduino-Uno-SCT-01311.png)
+
 
 
