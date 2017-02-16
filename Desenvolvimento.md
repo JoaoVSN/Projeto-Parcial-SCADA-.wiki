@@ -1,5 +1,5 @@
 O desenvolvimento do projeto foi principalmente realizado em cinco datas onde os estudantes se encontraram no laboratório. 
-Avanços menores ocorreram trabalhando com o projeto em casa e em datas anteriores.
+Progressos menores ocorreram trabalhando com o projeto em casa e em datas anteriores.
 Segue o histórico de avanços e dificuldades encontradas durante a implementação:
 
 # (28/01/2017)
