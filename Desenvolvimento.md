@@ -24,6 +24,5 @@ Segue o histórico de avanços e dificuldades encontradas durante a implementaç
 # (15/02/2017)
 + Avanços: Integração do circuito com o ScadaBR e análise da ferramenta.
 + Dificuldades: Problema com a porta analógia (A0) do Arduino que utilizamos. No Arduino MEGA 2560 foi necessário alterar o tempo de timeout do Scada para achar o Arduino na porta USB para 1000ms (foi necessário para que o ScadaBR reconhecesse, o tempo default de timout é 500ms). Correção de pequenos erros no código. Após finalmente começar a análise da corrente pelo sensor (funcionava como o esperado) um erro com a fonte queimou o componente. A análise do circuito e da ferramenta ficaram mais pobres/triviais que o planejado com a perda do sensor.
-![](http://imgur.com/a/zx34j)  
-
+![](http://imgur.com/a/zx34j)
  
