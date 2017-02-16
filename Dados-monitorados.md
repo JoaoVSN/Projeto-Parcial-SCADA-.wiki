@@ -12,3 +12,6 @@ A nossa análise foi feita em cima de 3 componentes: um sensor de corrente, um p
 
 **Histórico de estado do botão, com horários**
 ![](http://imgh.us/20170215_155336.jpg)
+
+O software permite analisar diferentes componentes como diferentes tipos (inteiro, binário, float, etc), diferentes espaços de tempo, correlacionar dados, gerar relatórios, etc.
+_Devido a um erro aconteceu a perda de um componente (sensor de corrente) enquanto analisávamos os dados. Instantaneamente percebemos a queima do sensor devido aos valores passados na tela e o gráfico da análise do sensor antes e depois do acidente._
