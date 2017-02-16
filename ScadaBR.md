@@ -14,4 +14,4 @@ O ScadaBR é uma alternativa gratuita de Sistema de Supervisão e Aquisição de
 
 Website: http://www.scadabr.com.br/
 Imagens do software durante o projeto: 
-![](http://imgur.com/a/QcISv)
+![](http://imgh.us/20170215_155308.jpg)
