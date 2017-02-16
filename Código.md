@@ -4,11 +4,11 @@ A ordem dos registradores declarados é importante. Ao adicionar um componente a
 
 O código abaixo pode ser adaptado para a inclusão de quaisquer componentes viáveis ao microcontrolador e reconhecíveis pelo ScadaBR.
 
-`//Bibliotecas necessarias para exibição no display Grove Light (Wire e rgb_lcd) e protocolo de comunicação de dados (SimpleModbusSlave)
-#include <Wire.h>
-#include <rgb_lcd.h>
-#include <SimpleModbusSlave.h>
-
+`//Bibliotecas necessarias para exibição no display Grove Light (Wire e rgb_lcd) e protocolo de comunicação de dados(SimpleModbusSlave)'
+'#include <Wire.h>'
+'#include <rgb_lcd.h>'
+'#include <SimpleModbusSlave.h>'
+'
 // Registradores e seus endereços. OFFSET do registrador relacionado ao potenciometro é o 0, sensor 1, botao 2.
 enum 
 {     
