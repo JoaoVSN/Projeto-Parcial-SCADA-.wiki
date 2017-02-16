@@ -7,5 +7,8 @@ A nossa análise foi feita em cima de 3 componentes: um sensor de corrente, um p
 ![](http://imgh.us/20170215_154948.jpg)
 
 
-**Gráfico mostra as bordas de subida (ligado/desligado) do botão **
+**Gráfico mostra as bordas de subida (ligado/desligado) do botão:**
 ![](http://imgh.us/20170215_155330.jpg)
+
+**Histórico de estado do botão, com horários**
+![](http://imgh.us/20170215_155336.jpg)
