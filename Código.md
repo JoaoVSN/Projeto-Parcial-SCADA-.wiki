@@ -4,7 +4,7 @@ A ordem dos registradores declarados é importante. Ao adicionar um componente a
 
 O código abaixo pode ser adaptado para a inclusão de quaisquer componentes viáveis ao microcontrolador e reconhecíveis pelo ScadaBR.
 ![](http://imgh.us/code1.png)
-![](http://imgh.us/code2.png)
+![](http://imgh.us/code4.png)
 ![](http://imgh.us/code3.png)
 
 
